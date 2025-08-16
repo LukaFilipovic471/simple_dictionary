@@ -1,0 +1,14 @@
+C:\Users\lukak\OneDrive\Radna površina\nokturno\bin\Debug\net9.0\nokturno.exe
+C:\Users\lukak\OneDrive\Radna površina\nokturno\bin\Debug\net9.0\nokturno.deps.json
+C:\Users\lukak\OneDrive\Radna površina\nokturno\bin\Debug\net9.0\nokturno.runtimeconfig.json
+C:\Users\lukak\OneDrive\Radna površina\nokturno\bin\Debug\net9.0\nokturno.dll
+C:\Users\lukak\OneDrive\Radna površina\nokturno\bin\Debug\net9.0\nokturno.pdb
+C:\Users\lukak\OneDrive\Radna površina\nokturno\obj\Debug\net9.0\nokturno.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lukak\OneDrive\Radna površina\nokturno\obj\Debug\net9.0\nokturno.AssemblyInfoInputs.cache
+C:\Users\lukak\OneDrive\Radna površina\nokturno\obj\Debug\net9.0\nokturno.AssemblyInfo.cs
+C:\Users\lukak\OneDrive\Radna površina\nokturno\obj\Debug\net9.0\nokturno.csproj.CoreCompileInputs.cache
+C:\Users\lukak\OneDrive\Radna površina\nokturno\obj\Debug\net9.0\nokturno.dll
+C:\Users\lukak\OneDrive\Radna površina\nokturno\obj\Debug\net9.0\refint\nokturno.dll
+C:\Users\lukak\OneDrive\Radna površina\nokturno\obj\Debug\net9.0\nokturno.pdb
+C:\Users\lukak\OneDrive\Radna površina\nokturno\obj\Debug\net9.0\nokturno.genruntimeconfig.cache
+C:\Users\lukak\OneDrive\Radna površina\nokturno\obj\Debug\net9.0\ref\nokturno.dll

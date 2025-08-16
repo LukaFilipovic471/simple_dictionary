@@ -1,0 +1,24 @@
+Test 1 - Dodavanje i ispis:
+Key: 1, Value: Jedan
+Key: 2, Value: Dva
+Key: 3, Value: Tri
+
+Test 2 - Pristup postojećem ključu:
+Dva
+Test 2 - Pristup nepostojećem ključu:
+Ključ '99' ne postoji.
+
+Test 3 - Provera postojanja ključa 3: True
+Test 3 - Provera postojanja vrednosti 'Dva': True
+
+Test 4 - Brisanje elementa sa ključem 2:
+Key: 1, Value: Jedan
+Key: 3, Value: Tri
+
+Test 5 - Brisanje svih elemenata:
+Prazan recnik!!!
+
+Test 6 - Iteracija kroz elemente:
+10 -> Deset
+20 -> Dvadeset
+30 -> Trideset
